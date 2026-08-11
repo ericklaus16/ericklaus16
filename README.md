@@ -29,12 +29,3 @@ I am a Software Engineer based in Brazil, specializing in building scalable web 
 **Tools & Architecture:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ericklaus16&show_icons=true&theme=radical&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ericklaus16&layout=compact&theme=radical&hide_border=true" height="150" alt="Top Languages" />
-</div>
