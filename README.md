@@ -6,7 +6,7 @@ I am a Software Engineer based in Brazil, specializing in building scalable web 
 
 ### 👨‍💻 About Me
 
-*   🛠️ Currently focusing on high-performance web development and AI integrations.
+*   🛠️ Currently focusing on web development and model context protocol.
 *   🧠 Experienced in building systems using **React**, **Typescript**, **Python** and **FastAPI**.
 *   📫 How to reach me: [ericklaus16@gmail.com](mailto:ericklaus16@gmail.com)
 *   🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/eric-klaus-a40b261b2/) or check out my [Portfolio](https://ericklaus16.github.io/).
